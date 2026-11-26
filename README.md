@@ -10,7 +10,7 @@ Lately, I've been especially curious about how machine learning models actually 
 
 <p align="center">
   <picture>
-    <img src=".github/assets/profile-header-dark.svg" alt="capyBearista: a brief introduction" width="100%" />
+    <img src=".github/assets/profile-header-dark.svg" alt="an image title card for capyBearista, the developer" width="100%" />
   </picture>
 </p>
 
